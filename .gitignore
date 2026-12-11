@@ -1,7 +1,11 @@
+```gitignore
 node_modules/
 .env
 .env.*
 !.env.example
+!.env.development
+!.env.production
+
 dist/
 
 *.log
@@ -14,3 +18,4 @@ Thumbs.db
 
 .vscode/
 .idea/
+```
